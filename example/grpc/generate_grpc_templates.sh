@@ -38,7 +38,7 @@ mv $CPP_DIR/${PROJECT_NAME}*.h $HEADER_DIR/
 echo "${ECHO_PREFIX} Output C++ header to ${HEADER_DIR}"
 
 echo "${ECHO_PREFIX} Generate Python gRPC client templete"
-python -m grpc_tools.protoc -I$PROTO_DIR --python_out=$PYTHON_DIR --grpc_python_out=$PYTHON_DIR $PROTO_DIR/$PROJECT_NAME.proto
+python3 -m grpc_tools.protoc -I$PROTO_DIR --python_out=$PYTHON_DIR --grpc_python_out=$PYTHON_DIR $PROTO_DIR/$PROJECT_NAME.proto
 echo "${ECHO_PREFIX} Output Python client to ${HEADER_DIR}"
 
 echo "${ECHO_PREFIX} Generate Ruby gRPC client templete"
